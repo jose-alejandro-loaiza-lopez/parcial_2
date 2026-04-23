@@ -231,7 +231,6 @@ class _EstablecimientoCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final baseUrl = 'https://parking.visiontic.com.co';
 
     return Material(
       color: Colors.white,
