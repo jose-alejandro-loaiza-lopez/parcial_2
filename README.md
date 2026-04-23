@@ -183,7 +183,28 @@ lib/
 
 ## 📸 Capturas de pantalla
 
-> *Agregar aquí las capturas del Dashboard, Estadísticas (4 gráficas), Listado de establecimientos (skeleton + datos), Formulario crear, Formulario editar y Eliminación.*
+Panel Principal
+
+![Dashboard](Screenshots/Screenshot_2026-04-23-16-42-40-162_com.example.parcial_2.jpg)
+
+Estadisticas
+
+![Estadisticas](Screenshots/Screenshot_2026-04-23-16-42-43-792_com.example.parcial_2.jpg)
+![Estadisticas](Screenshots/Screenshot_2026-04-23-16-42-49-523_com.example.parcial_2.jpg)
+
+Establecimientos CRUD
+
+Ver
+![Establecimientos](Screenshots/Screenshot_2026-04-23-16-43-01-566_com.example.parcial_2.jpg)
+Crear
+![Establecimientos](Screenshots/Screenshot_2026-04-23-16-44-11-137_com.example.parcial_2.jpg)
+Ver detalles
+![Establecimientos](Screenshots/Screenshot_2026-04-23-16-44-21-372_com.example.parcial_2.jpg)
+Editar
+![Establecimientos](Screenshots/Screenshot_2026-04-23-16-44-27-036_com.example.parcial_2.jpg)
+Eliminar
+![Establecimientos](Screenshots/Screenshot_2026-04-23-16-44-32-650_com.example.parcial_2.jpg)
+
 
 ---
 
